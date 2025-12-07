@@ -1,0 +1,117 @@
+1010853 - Best Match (Highest Tradable): M4_U12.txt with 54222 Tradable lines
+1010840 - Best Match (Highest Tradable): M4_U12.txt with 54186 Tradable lines
+1010856 - Best Match (Highest Tradable): M4_U12.txt with 54184 Tradable lines
+1010795 - Best Match (Highest Tradable): M4_U12.txt with 54183 Tradable lines
+1010846 - Best Match (Highest Tradable): M4_U12.txt with 54177 Tradable lines
+1010859 - Best Match (Highest Tradable): M4_U12.txt with 54177 Tradable lines
+1010891 - Best Match (Highest Tradable): M4_U12.txt with 54173 Tradable lines
+1010838 - Best Match (Highest Tradable): M4_U12.txt with 54167 Tradable lines
+1010845 - Best Match (Highest Tradable): M4_U12.txt with 54167 Tradable lines
+1010876 - Best Match (Highest Tradable): M4_U12.txt with 54163 Tradable lines
+1010854 - Best Match (Highest Tradable): M4_U12.txt with 54161 Tradable lines
+1010883 - Best Match (Highest Tradable): M4_U12.txt with 54160 Tradable lines
+1010888 - Best Match (Highest Tradable): M4_U12.txt with 54157 Tradable lines
+1010833 - Best Match (Highest Tradable): M4_U12.txt with 54151 Tradable lines
+1010874 - Best Match (Highest Tradable): M4_U12.txt with 54147 Tradable lines
+1010881 - Best Match (Highest Tradable): M4_U12.txt with 54145 Tradable lines
+1010892 - Best Match (Highest Tradable): M4_U12.txt with 54140 Tradable lines
+1010850 - Best Match (Highest Tradable): M4_U12.txt with 54138 Tradable lines
+1010843 - Best Match (Highest Tradable): M4_U12.txt with 54137 Tradable lines
+1010895 - Best Match (Highest Tradable): M4_U12.txt with 54132 Tradable lines
+1010835 - Best Match (Highest Tradable): M4_U12.txt with 54126 Tradable lines
+1010887 - Best Match (Highest Tradable): M4_U12.txt with 54123 Tradable lines
+1010816 - Best Match (Highest Tradable): M4_U12.txt with 54121 Tradable lines
+1010836 - Best Match (Highest Tradable): M4_U12.txt with 54121 Tradable lines
+1010860 - Best Match (Highest Tradable): M4_U12.txt with 54112 Tradable lines
+1010804 - Best Match (Highest Tradable): M4_U12.txt with 54111 Tradable lines
+1010878 - Best Match (Highest Tradable): M4_U12.txt with 54111 Tradable lines
+1010873 - Best Match (Highest Tradable): M4_U12.txt with 54103 Tradable lines
+1010810 - Best Match (Highest Tradable): M4_U12.txt with 54102 Tradable lines
+1010821 - Best Match (Highest Tradable): M4_U12.txt with 54097 Tradable lines
+1010802 - Best Match (Highest Tradable): M4_U12.txt with 54095 Tradable lines
+1010815 - Best Match (Highest Tradable): M4_U12.txt with 54095 Tradable lines
+1010849 - Best Match (Highest Tradable): M4_U12.txt with 54095 Tradable lines
+1010808 - Best Match (Highest Tradable): M4_U12.txt with 54089 Tradable lines
+1010797 - Best Match (Highest Tradable): M4_U12.txt with 54081 Tradable lines
+1010822 - Best Match (Highest Tradable): M4_U12.txt with 54080 Tradable lines
+1010819 - Best Match (Highest Tradable): M4_U12.txt with 54076 Tradable lines
+1010793 - Best Match (Highest Tradable): M4_U12.txt with 54069 Tradable lines
+1010896 - Best Match (Highest Tradable): M4_U12.txt with 54069 Tradable lines
+1010884 - Best Match (Highest Tradable): M4_U12.txt with 54067 Tradable lines
+1010812 - Best Match (Highest Tradable): M4_U12.txt with 54065 Tradable lines
+1010806 - Best Match (Highest Tradable): M4_U12.txt with 54060 Tradable lines
+1010801 - Best Match (Highest Tradable): M4_U12.txt with 54058 Tradable lines
+1010799 - Best Match (Highest Tradable): M4_U12.txt with 54054 Tradable lines
+1010824 - Best Match (Highest Tradable): M4_U12.txt with 54019 Tradable lines
+1010962 - Best Match (Highest Tradable): M4_U18.txt with 49239 Tradable lines
+1010968 - Best Match (Highest Tradable): M4_U18.txt with 49222 Tradable lines
+1010964 - Best Match (Highest Tradable): M4_U17.txt with 49213 Tradable lines
+1010966 - Best Match (Highest Tradable): M4_U18.txt with 49201 Tradable lines
+1010960 - Best Match (Highest Tradable): M4_U18.txt with 49184 Tradable lines
+1010953 - Best Match (Highest Tradable): M4_U18.txt with 49159 Tradable lines
+1010970 - Best Match (Highest Tradable): M4_U18.txt with 49151 Tradable lines
+1010954 - Best Match (Highest Tradable): M4_U17.txt with 49137 Tradable lines
+1010957 - Best Match (Highest Tradable): M4_U18.txt with 49103 Tradable lines
+1010958 - Best Match (Highest Tradable): M4_U18.txt with 49075 Tradable lines
+1010862 - Best Match (Highest Tradable): M4_U12.txt with 49066 Tradable lines
+1010899 - Best Match (Highest Tradable): M4_U12.txt with 49064 Tradable lines
+1010826 - Best Match (Highest Tradable): M4_U12.txt with 48930 Tradable lines
+1010972 - Best Match (Highest Tradable): M4_U12.txt with 47527 Tradable lines
+1010900 - Best Match (Highest Tradable): M4_U12.txt with 42523 Tradable lines
+1010865 - Best Match (Highest Tradable): M4_U12.txt with 42477 Tradable lines
+1010828 - Best Match (Highest Tradable): M4_U12.txt with 42342 Tradable lines
+1010974 - Best Match (Highest Tradable): M4_U12.txt with 10840 Tradable lines
+1010903 - Best Match (Highest Tradable): M4_U12.txt with 5664 Tradable lines
+1010866 - Best Match (Highest Tradable): M4_U12.txt with 5596 Tradable lines
+1010830 - Best Match (Highest Tradable): M4_U12.txt with 5507 Tradable lines
+1010977 - Best Match (Highest Tradable): M4_U12.txt with 4995 Tradable lines
+1010981 - Best Match (Highest Tradable): M4_U12.txt with 4961 Tradable lines
+1010978 - Best Match (Highest Tradable): M4_U12.txt with 4937 Tradable lines
+1010982 - Best Match (Highest Tradable): M4_U12.txt with 4908 Tradable lines
+1010984 - Best Match (Highest Tradable): M4_U12.txt with 4869 Tradable lines
+1010986 - Best Match (Highest Tradable): M4_U12.txt with 4829 Tradable lines
+1010988 - Best Match (Highest Tradable): M4_U12.txt with 4789 Tradable lines
+1010991 - Best Match (Highest Tradable): M4_U12.txt with 4753 Tradable lines
+1010908 - Best Match (Highest Tradable): M4_U12.txt with 44 Tradable lines
+1010906 - Best Match (Highest Tradable): M4_U12.txt with 29 Tradable lines
+1010911 - Best Match (Highest Tradable): M4_U12.txt with 28 Tradable lines
+1010869 - Best Match (Highest Tradable): M4_U12.txt with 14 Tradable lines
+1010871 - Best Match (Highest Tradable): M4_U12.txt with 6 Tradable lines
+1010904 - Best Match (Highest Tradable): M4_U12.txt with 6 Tradable lines
+
+Sum of counts by Combination (MARGN_INC, USPD):
+Combination (M4_U12): Total Tradable = 3315470, Total NOT_MATCHED = 1014650
+Combination (M4_U13): Total Tradable = 3315374, Total NOT_MATCHED = 1014746
+Combination (M4_U14): Total Tradable = 3315352, Total NOT_MATCHED = 1014768
+Combination (M4_U15): Total Tradable = 3315299, Total NOT_MATCHED = 1014821
+Combination (M4_U16): Total Tradable = 3315272, Total NOT_MATCHED = 1014848
+Combination (M4_U17): Total Tradable = 3315225, Total NOT_MATCHED = 1014895
+Combination (M4_U18): Total Tradable = 3315182, Total NOT_MATCHED = 1014938
+Combination (M5_U12): Total Tradable = 3314800, Total NOT_MATCHED = 1015320
+Combination (M5_U13): Total Tradable = 3314759, Total NOT_MATCHED = 1015361
+Combination (M5_U14): Total Tradable = 3314727, Total NOT_MATCHED = 1015393
+Combination (M5_U15): Total Tradable = 3314677, Total NOT_MATCHED = 1015443
+Combination (M5_U16): Total Tradable = 3314615, Total NOT_MATCHED = 1015505
+Combination (M5_U17): Total Tradable = 3314577, Total NOT_MATCHED = 1015543
+Combination (M5_U18): Total Tradable = 3314505, Total NOT_MATCHED = 1015615
+Combination (M6_U12): Total Tradable = 3314120, Total NOT_MATCHED = 1016000
+Combination (M6_U13): Total Tradable = 3314066, Total NOT_MATCHED = 1016054
+Combination (M6_U14): Total Tradable = 3314049, Total NOT_MATCHED = 1016071
+Combination (M6_U15): Total Tradable = 3314010, Total NOT_MATCHED = 1016110
+Combination (M6_U16): Total Tradable = 3313960, Total NOT_MATCHED = 1016160
+Combination (M6_U18): Total Tradable = 3313940, Total NOT_MATCHED = 1016180
+Combination (M6_U17): Total Tradable = 3313927, Total NOT_MATCHED = 1016193
+Combination (M7_U12): Total Tradable = 3313652, Total NOT_MATCHED = 1016468
+Combination (M7_U13): Total Tradable = 3313563, Total NOT_MATCHED = 1016557
+Combination (M7_U14): Total Tradable = 3313502, Total NOT_MATCHED = 1016618
+Combination (M7_U15): Total Tradable = 3313466, Total NOT_MATCHED = 1016654
+Combination (M7_U16): Total Tradable = 3313452, Total NOT_MATCHED = 1016668
+Combination (M7_U17): Total Tradable = 3313451, Total NOT_MATCHED = 1016669
+Combination (M7_U18): Total Tradable = 3313430, Total NOT_MATCHED = 1016690
+Combination (M8_U12): Total Tradable = 3313126, Total NOT_MATCHED = 1016994
+Combination (M8_U13): Total Tradable = 3313073, Total NOT_MATCHED = 1017047
+Combination (M8_U14): Total Tradable = 3313033, Total NOT_MATCHED = 1017087
+Combination (M8_U15): Total Tradable = 3312991, Total NOT_MATCHED = 1017129
+Combination (M8_U16): Total Tradable = 3312962, Total NOT_MATCHED = 1017158
+Combination (M8_U17): Total Tradable = 3312899, Total NOT_MATCHED = 1017221
+Combination (M8_U18): Total Tradable = 3312884, Total NOT_MATCHED = 1017236

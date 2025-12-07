@@ -1,0 +1,38 @@
+Best Match (Highest Tradable): M4_U12.txt with 54069 Tradable lines
+Lowest NOT_MATCHED: M4_U12.txt with 0 NOT_MATCHED lines
+
+Remaining files sorted by Tradable count:
+M4_U13.txt - Tradable: 54069, NOT_MATCHED: 0
+M4_U14.txt - Tradable: 54069, NOT_MATCHED: 0
+M4_U15.txt - Tradable: 54069, NOT_MATCHED: 0
+M4_U16.txt - Tradable: 54069, NOT_MATCHED: 0
+M4_U17.txt - Tradable: 54069, NOT_MATCHED: 0
+M4_U18.txt - Tradable: 54069, NOT_MATCHED: 0
+M5_U12.txt - Tradable: 54069, NOT_MATCHED: 0
+M5_U13.txt - Tradable: 54069, NOT_MATCHED: 0
+M5_U14.txt - Tradable: 54069, NOT_MATCHED: 0
+M5_U15.txt - Tradable: 54069, NOT_MATCHED: 0
+M5_U16.txt - Tradable: 54069, NOT_MATCHED: 0
+M5_U17.txt - Tradable: 54069, NOT_MATCHED: 0
+M5_U18.txt - Tradable: 54069, NOT_MATCHED: 0
+M6_U12.txt - Tradable: 54069, NOT_MATCHED: 0
+M6_U13.txt - Tradable: 54069, NOT_MATCHED: 0
+M6_U14.txt - Tradable: 54069, NOT_MATCHED: 0
+M6_U15.txt - Tradable: 54069, NOT_MATCHED: 0
+M6_U16.txt - Tradable: 54069, NOT_MATCHED: 0
+M6_U17.txt - Tradable: 54069, NOT_MATCHED: 0
+M6_U18.txt - Tradable: 54069, NOT_MATCHED: 0
+M7_U12.txt - Tradable: 54069, NOT_MATCHED: 0
+M7_U13.txt - Tradable: 54069, NOT_MATCHED: 0
+M7_U14.txt - Tradable: 54069, NOT_MATCHED: 0
+M7_U15.txt - Tradable: 54069, NOT_MATCHED: 0
+M7_U16.txt - Tradable: 54069, NOT_MATCHED: 0
+M7_U17.txt - Tradable: 54069, NOT_MATCHED: 0
+M7_U18.txt - Tradable: 54069, NOT_MATCHED: 0
+M8_U12.txt - Tradable: 54069, NOT_MATCHED: 0
+M8_U13.txt - Tradable: 54069, NOT_MATCHED: 0
+M8_U14.txt - Tradable: 54069, NOT_MATCHED: 0
+M8_U15.txt - Tradable: 54069, NOT_MATCHED: 0
+M8_U16.txt - Tradable: 54069, NOT_MATCHED: 0
+M8_U17.txt - Tradable: 54069, NOT_MATCHED: 0
+M8_U18.txt - Tradable: 54069, NOT_MATCHED: 0
