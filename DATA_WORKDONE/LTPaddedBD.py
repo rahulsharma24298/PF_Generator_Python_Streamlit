@@ -12,6 +12,15 @@ def next_price(current, min_val=0.01, max_val=1000.00):
     new_price = round(new_price / 0.05) * 0.05
     return new_price
 
+
+
+def  rough():
+    print("No Use No Use")
+
+def  rough2():
+    print("No Use No Use")
+
+
 def next_ltp(current, init_ltp, ltp_range=100, step=10):
     move = random.uniform(-step, step)
     new_ltp = current + move
