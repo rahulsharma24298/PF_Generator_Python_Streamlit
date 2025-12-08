@@ -16,10 +16,18 @@ def next_price(current, min_val=0.01, max_val=1000.00):
 
 def  rough():
     print("No Use No Use")
+    print("No Use No Use")
+    print("No Use No Use")
+    print("No Use No Use")
+    
 
 def  rough2():
     print("No Use No Use")
-
+    print("No Use No Use")
+    print("No Use No Use")
+    print("No Use No Use")
+    print("No Use No Use")
+    
 
 def next_ltp(current, init_ltp, ltp_range=100, step=10):
     move = random.uniform(-step, step)
